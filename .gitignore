@@ -1,0 +1,15 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node / Electron
+node_modules/
+dist/
+build/
+out/
+*.log
+
+# macOS
+.DS_Store
